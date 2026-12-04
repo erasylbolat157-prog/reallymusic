@@ -1,0 +1,6 @@
+{
+  "name": "Really Music",
+  "description": "All your music. One place. Minimalist monochrome Liquid Glass offline music player by VizarT.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
